@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;Auto Shop;;;
+FN:Auto Shop
+ORG:Auto Shop
+TITLE:Expertos en Accesorios
+TEL;TYPE=WORK,VOICE,pref:+50252227773
+TEL;TYPE=WORK,VOICE:+50247474400
+URL:https://maps.app.goo.gl/d5kcfBg1nusR8R9f8
+ADR;TYPE=WORK:;;Km. 193.5 entrada a Salcajá;Quetzaltenango;;;Guatemala
+END:VCARD
